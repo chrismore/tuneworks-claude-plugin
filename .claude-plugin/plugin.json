@@ -1,7 +1,7 @@
 {
   "name": "tuneworks",
   "displayName": "TuneWorks",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Performance car data & tools: Track every build change, setup, session, maintenance item, and data log—then turn your connected garage history into better decisions at the next event.",
   "icon": "./assets/tuneworks-icon.png",
   "author": {
